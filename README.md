@@ -28,7 +28,6 @@ selama satu semester.
 | 07 | [Database Android](./modul-07/) | [modul-07](./modul-07/) |
 | 08 | [Web service Android](./modul-08/) | [modul-08](./modul-08/) |
 | 09 | [Publikasi Android](./modul-09/) | [modul-09](./modul-09/) |
-| 10 | [Sensor Android](./modul-10/) | [modul-10](./modul-10/) |
 
 ## Cara Menjalankan Aplikasi
 
